@@ -1,0 +1,33 @@
+{
+  "name": "play-dino",
+  "version": "1.0.0",
+  "description": "The Chrome dino game, in your terminal. Run `npx play-dino`.",
+  "bin": {
+    "play-dino": "bin/play-dino.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "keywords": [
+    "dino",
+    "game",
+    "terminal",
+    "cli",
+    "t-rex",
+    "chrome"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohiwalla/terminal-dino.git"
+  },
+  "homepage": "https://github.com/mohiwalla/terminal-dino#readme",
+  "bugs": {
+    "url": "https://github.com/mohiwalla/terminal-dino/issues"
+  },
+  "author": "mohiwalla",
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "MIT"
+}
